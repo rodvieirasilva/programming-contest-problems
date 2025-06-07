@@ -20,6 +20,7 @@ Each problem is provided in both **English** and **Português (Portuguese)**, in
 
 ## 📁 Repository Structure
 
+```
 programming-contest-problems/
 ├── problem/
 │ ├── problem_en.md # English problem description
@@ -31,6 +32,7 @@ programming-contest-problems/
 │         └── problem.py
 ├── README.md
 
+```
 
 ---
 
