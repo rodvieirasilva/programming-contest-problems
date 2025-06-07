@@ -1,0 +1,27 @@
+
+[tools]
+#python = "3.12"
+
+[tasks.runall]
+run = [
+"python -m coverage run solution/pt-br/silva_star.py < silva_star_pt-br.in > silva_star_pt-br.out",
+"python -m coverage report",
+"python -m coverage html",
+"cd solution/pt-br",
+"javac silva_star.java",
+"java silva_star < ../../silva_star_pt-br.in > silva_star.java.out",
+"g++.exe silva_star.cpp -o silva_star.exe",
+"silva_star.exe < ../../silva_star_pt-br.in > silva_star.cpp.out"
+]
+
+[tasks.gen]
+run = [
+    "python input_generator.py pt-br 10 > silva_star_pt-br.in",
+    "python input_generator.py en 10 > silva_star_en.in"
+]
+
+[settings]
+windows_executable_extensions = ["exe", "bat", "cmd", "com", "ps1", "vbs", "nu", "sh", ""]
+windows_default_file_shell_args = "D:\\Program Files\\Git\\usr\\bin\\bash.exe"
+use_file_shell_for_executable_tasks = true
+

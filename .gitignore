@@ -1,0 +1,6 @@
+htmlcov
+*.zip
+*.class
+.coverage
+*.exe
+others
